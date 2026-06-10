@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f5f7;
+  color: #172b4d;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+input {
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus {
+  border-color: #0052cc !important;
+}
